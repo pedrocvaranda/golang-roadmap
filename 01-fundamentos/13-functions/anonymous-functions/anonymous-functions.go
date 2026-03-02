@@ -11,8 +11,5 @@ func main() {
 		return fmt.Sprintf("Função anônima recebendo argumento: %s", texto)
 	}("Olá, esta é uma função anônima que recebe um argumento e retorna uma string formatada")
 
-	
 	fmt.Println(retorno)
-	
-
 }
