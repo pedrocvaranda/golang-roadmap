@@ -1,11 +1,18 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+)
 
+// Funções são blocos de código reutilizáveis que realizam uma tarefa específica. 
+// Elas podem receber parâmetros e retornar valores.
+
+// Função que recebe dois números e retorna a soma
 func sum(n1 int8, n2 int8) int8 {
 	return n1 + n2
 }
 
+// Função que recebe dois números e retorna a soma e a subtração
 func calcs(n1, n2 float64) (float64, float64) {
 	sum := n1 + n2
 	sub := n1 - n2
@@ -29,4 +36,5 @@ func main() {
 
 	resultf := f("Hello World")
 	fmt.Println(resultf)
+
 }
