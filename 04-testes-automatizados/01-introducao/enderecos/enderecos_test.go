@@ -1,6 +1,7 @@
-package enderecos
+package enderecos_test
 
 import (
+	. "intro-tests/enderecos"
 	"testing"
 )
 
