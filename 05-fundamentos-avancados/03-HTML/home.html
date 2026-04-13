@@ -5,11 +5,33 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>🏠 Home</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #A5BEFA;
+            margin: 0;
+            padding: 20px;
+        }
+        h2 {
+            color: #B3093F;
+            font-size: x-large;
+        }
+        h4 {
+            color: #451531;
+            font-size: large;
+        }
+    </style>
 </head>
 
 <body>
     <h2>Home</h2>
-    <h4>Seja bem-vindo, {{.Nome}}!</h4>
+    <button id="button">Click me</button>
+    <script>
+        var button = document.getElementById("button");
+        button.onclick = function() {
+            alert("Hello, {{.Nome}}!");
+        }
+    </script>
 </body>
 
 </html>
