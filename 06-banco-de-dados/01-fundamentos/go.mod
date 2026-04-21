@@ -1,4 +1,4 @@
-module banco-de-dados
+module dba
 
 go 1.26.2
 
