@@ -16,9 +16,11 @@ func main() {
 	// Delete - DELETE
 
 	router := mux.NewRouter()
-	router.HandleFunc("/usuarios", servidor.CriarUsuario).Methods(http.MethodPost)
-	router.HandleFunc("/usuarios", servidor.BuscarUsuarios).Methods(http.MethodGet)
-	router.HandleFunc("/usuarios/{id}", servidor.BuscarUsuario).Methods(http.MethodGet)
+	router.HandleFunc("/usuarios", servidor.CriarUsuario).Methods(http.MethodPost) //localhost:5000/usuarios
+	router.HandleFunc("/usuarios", servidor.BuscarUsuarios).Methods(http.MethodGet) //localhost:5000/usuarios
+	router.HandleFunc("/usuarios/{id}", servidor.BuscarUsuario).Methods(http.MethodGet) //localhost:5000/usuarios/1
+	router.HandleFunc("/usuarios/{id}", servidor.AtualizarUsuario).Methods(http.MethodPut) //localhost:5000/usuarios/1
+	router.HandleFunc("/usuarios/{id}", servidor.DeletarUsuario).Methods(http.MethodDelete) //localhost:5000/usuarios/1
 
 	fmt.Println("Escutando na porta 5000")
 	log.Fatal(http.ListenAndServe(":5000", router))
