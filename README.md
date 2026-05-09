@@ -238,8 +238,8 @@ Este projeto está licenciado sob a MIT License — veja o arquivo [LICENSE](LIC
 - [Varandian Optics Simulator](https://github.com/pedrocvaranda/varadian-optics-simulator) — Visualização 2D de propagação de luz em espaços curvos
 - [Cash Allocation Model](https://github.com/pedrocvaranda/modelo_alocacao_caixa) — Otimizador financeiro baseado em ML
 ---
- 
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.18529639-blue?style=flat&logo=doi)](https://doi.org/10.5281/zenodo.20099794) 
 [![Go](https://img.shields.io/badge/Go-1.21+-00ADD8.svg)](https://go.dev)
 [![Status](https://img.shields.io/badge/Status-Active-success.svg)](https://github.com/pedrocvaranda/golang-roadmap)
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![Topics](https://img.shields.io/badge/Topics-golang%20%7C%20education%20%7C%20roadmap-blue.svg)](https://github.com/pedrocvaranda/golang-roadmap)
+
