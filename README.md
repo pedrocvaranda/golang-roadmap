@@ -13,11 +13,11 @@ Cada módulo contém exemplos executáveis, exercícios comentados e referência
 **Destaques:**
  
 - 🧱 Fundamentos sólidos: tipos, structs, interfaces, goroutines
-- ⚙️ Aplicações CLI completas com `os`, `flag` e `cobra`
+- ⚙️ Aplicações CLI completas com `os`, `flag`
 - 🔄 Concorrência idiomática com goroutines, channels e `sync`
 - 🧪 Testes automatizados com o pacote padrão `testing`
 - 🚀 Fundamentos avançados: generics, reflection, context
-- 🗄️ Banco de dados com `database/sql`, `mysql` e Postman
+- 🗄️ Banco de dados com `database/sql` e `mysql` 
 ---
  
 ## 🚀 Quick Start
