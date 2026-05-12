@@ -17,7 +17,7 @@ Cada módulo contém exemplos executáveis, exercícios comentados e referência
 - 🔄 Concorrência idiomática com goroutines, channels e `sync`
 - 🧪 Testes automatizados com o pacote padrão `testing`
 - 🚀 Fundamentos avançados: generics, reflection, context
-- 🗄️ Banco de dados com `database/sql`, `pgx` e ORMs
+- 🗄️ Banco de dados com `database/sql`, `mysql` e Postman
 ---
  
 ## 🚀 Quick Start
