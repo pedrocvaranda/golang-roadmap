@@ -210,15 +210,15 @@ func TestAdd(t *testing.T) {
 
 ## Sobre o Autor
 
-**Pedro Coutinho Varanda**
+**Pedro Coutinho Varanda** — Futuro estudante de Matemática Aplicada na **FGV EMAp** (admissão em 2º lugar, bolsa integral, início em 2027), com foco em finanças quantitativas, machine learning e simulações de Monte Carlo. Autor de *Varandian Optics: A Non-Euclidean Formulation of Light Propagation*.
 
-- **#1 Brasil** — Olimpíada Nacional de Astronomia (OBA 2025, Nota Perfeita)
-- **#2 Brasil** — OBA 2023
-- **#3 Brasil** — OBA 2024
-- **3x Selecionado** — International Olympiad on Astronomy and Astrophysics (IOAA)
-- **4x Ouro** — Competição Canguru de Matemática (2022–2025)
+### Destaques em Olimpíadas
+- **IYMC 2026:** Medalha de Prata — **#2 no Brasil** (Top 2% global)
+- **IOAA:** 4x Selecionado para a seleção nacional brasileira de Astronomia e Astrofísica
+- **OBA 2025:** Medalha de Ouro — **#1 no Brasil** (Nota perfeita) *(também #2 no Brasil em 2023 e #3 em 2024)*
+- **Canguru de Matemática:** 4x Ouro consecutivo (2022–2025) e Prata (2026)
 
-ML/AI enthusiast | Rio de Janeiro, Brasil
+📍 Rio de Janeiro, Brasil
 
 [GitHub](https://github.com/pedrocvaranda) • [ORCID](https://orcid.org/0009-0004-5199-1745) • [Email](mailto:pedrocvaranda@gmail.com)
 
